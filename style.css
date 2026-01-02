@@ -1,0 +1,229 @@
+.first-container{
+     height: 50px;
+     width: 100%;
+}
+.first-container h1{
+     text-align: center;
+      color: white;
+}
+     
+.second-container{
+     height: 40px;
+     width: 100%;
+     
+     cursor: pointer;
+}
+.second-container :hover{
+     color: darkgray;
+}
+     
+.second-container a{
+     display: inline;
+     color: white;
+      margin-left: 15%;
+}
+.second-container img{
+     width: 20px;
+     margin-left: 140px;
+     margin-top: 10px;
+     color: white;
+}
+
+.bars1{
+      height: 330px;
+      width: 430px;
+      border: 3px double blue;
+      border-radius: 30px;
+      margin-left: 50px;
+      margin-top: 40px;
+
+}
+.bars1:hover{
+     transform: scale(0.95);
+}
+.bars1 p{
+        text-align: center;
+        color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.bars1 h4{
+     margin-left: 150px;
+     color: white;
+}
+.bars1 a{
+     color: white;
+     margin-left: 180px;
+     cursor: pointer;
+}
+ .bars1 img{
+     height: 150px;
+     width: 200px;
+     margin-left: 120px;
+     border: 4PX double red;
+     
+ }
+ .bars1 a:hover{
+       opacity: 0.20;
+
+}
+
+
+
+
+.bars2{
+      height: 330px;
+      width: 430px;
+      border: 3px double blue;
+      border-radius: 30px;
+      margin-left: 50px;
+      margin-top: 40px;
+
+}
+.bars2:hover{
+     transform: scale(0.95);
+}
+.bars2 p{
+        text-align: center;
+        color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+        
+     
+.bars2 h4{
+     margin-left: 150px;
+     color: white;
+}
+.bars2 a{
+     color: white;
+     margin-left: 180px;
+     cursor: pointer;
+}
+.bars2 a:hover{
+       opacity: 0.20;
+
+}
+.bars2 img{
+     height:150px;
+     
+     width: 200px;
+     margin-left: 120px;
+          border: 4PX double red;
+}
+
+
+.bars3{
+      height: 330px;
+      width: 430px;
+      border: 3px double blue;
+      border-radius: 30px;
+     
+      margin-left: 50px;
+     margin-top: 40px;
+
+}
+.bars3:hover{
+     transform: scale(0.95);
+}
+.bars3 h4{
+     margin-left: 150px;
+     color: white;
+}
+.bars3 a{
+     color: white;
+     margin-left: 180px;
+     cursor: pointer;
+}
+.bars3 a:hover{
+       opacity: 0.20;
+
+}
+.bars3 p{
+        text-align: center;
+        color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+        
+
+.bars3 img{
+     height: 150px;
+     width: 200px;
+     margin-left: 120px;
+     border:3PX double red;
+
+
+
+}    
+.container{
+     display: flex;
+}
+
+.img{
+     height: 20px;
+     width: 20px;
+     position: relative;
+     top: 72px;
+     left: 649px;
+}
+.fssai{
+     color: white;
+     position: relative;
+     top: 70px;
+     margin-left: 650px;
+     
+}
+.india{
+     color: white;
+     position: relative;
+     top: 85px;
+     margin-left: 660px;
+     
+}
+.email{
+     color: white;
+     position: relative;
+     top: 100px;
+      margin-left: 600px;
+
+}
+.location{
+     color: white;
+     position: relative;
+     top: 110px;
+      margin-left: 500px;
+     
+}
+.visit{
+     color: white;
+     position: relative;
+     top: 120px;
+      margin-left: 680px;
+
+     
+}
+.i50{
+     height: 40px;
+     width: 50px;
+     position: absolute;
+     top: 170px;
+     left: 90px;
+     border: 1px red solid;
+
+}
+.m50{
+     height: 40px;
+     width: 50px;
+     position: absolute;
+     top: 170px;
+     right: 59%;
+     border: 1px red solid;
+
+}
+.g50{
+     height: 40px;
+     width: 50px;
+     position: absolute;
+     top: 170px;
+     right: 27%;
+     border: 1px red solid;
+}
